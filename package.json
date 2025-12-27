@@ -1,0 +1,16 @@
+{
+  "name": "deatails-page",
+  "version": "1.0.0",
+  "description": "a details page basic express js",
+  "main": "index.js",
+  "scripts": {
+    "test": "dev"
+  },
+  "author": "Khushi Srivastava",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11"
+  }
+}
